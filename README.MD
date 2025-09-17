@@ -7,5 +7,5 @@ mvn clean package
 ### Run
 
 ```sh
-java -jar target/jukebox-1.0-SNAPSHOT.jar
+java -jar target/Jukebox-1.0.jar
 ```
